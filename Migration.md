@@ -13,7 +13,7 @@ The new `sf crud-mdapi read` command aligns the flags and behavior with the `sf 
 - **renamed flag**: `--sourcepath` (`-p`) is now `--source-dir` (`-d`)
 - **changed flag**: `--metadata` can now be specified multiple times instead of only once as comma-separated string
 - the global sf flag `--flags-dir` is now supported
-- metadata like `CustomObjectTranslation` is now **decomposed** into multiple files (e.g. `.objectTranslation-meta.xml`, `.fieldTranslation-meta.xml`)
+- Metadata like `CustomObjectTranslation` is now **decomposed** into multiple files (e.g. `.objectTranslation-meta.xml`, `.fieldTranslation-meta.xml`)
 
 ## Upgrade Instructions
 
