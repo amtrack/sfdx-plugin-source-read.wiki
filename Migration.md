@@ -1,3 +1,7 @@
+# `sf crud-mdapi read`
+
+Migrate from `sf force source read` to `sf crud‐mdapi read`.
+
 The new `sf crud-mdapi read` command replaces `sf force source read` which is now deprecated and will be removed in the next major release (`v2`).
 
 ## Changes
